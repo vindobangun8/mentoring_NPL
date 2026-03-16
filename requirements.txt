@@ -9,3 +9,5 @@ fastapi
 jupyterlab
 requests
 xgboost
+uvicorn
+streamlit
